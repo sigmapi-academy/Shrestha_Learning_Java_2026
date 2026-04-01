@@ -1,0 +1,14 @@
+#BlueJ class context
+comment0.target=MatrixOperation
+comment0.text=\r\n\ Write\ a\ description\ of\ class\ MatrixOperation\ here.\r\n\r\n\ @author\ (your\ name)\r\n\ @version\ (a\ version\ number\ or\ a\ date)\r\n
+comment1.params=A\ msg\ sc
+comment1.target=void\ input(int[][],\ java.lang.String,\ java.util.Scanner)
+comment2.params=A\ msg
+comment2.target=void\ print2DArray(int[][],\ java.lang.String)
+comment3.params=A\ sumR\ sumC
+comment3.target=void\ findSumOfEachRowAndColumn(int[][],\ int[],\ int[])
+comment4.params=A\ msg
+comment4.target=void\ print1DArray(int[],\ java.lang.String)
+comment5.params=args
+comment5.target=void\ main(java.lang.String[])
+numComments=6

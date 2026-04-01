@@ -1,0 +1,6 @@
+#BlueJ class context
+comment0.target=StudentMarks
+comment0.text=\r\n\ Write\ a\ description\ of\ class\ StudentMarks\ here.\r\n\r\n\ @author\ (your\ name)\r\n\ @version\ (a\ version\ number\ or\ a\ date)\r\n
+comment1.params=rollNum\ name\ marks
+comment1.target=void\ displayMarks(int,\ java.lang.String,\ int[])
+numComments=2
