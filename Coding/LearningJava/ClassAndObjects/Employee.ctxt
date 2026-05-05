@@ -1,0 +1,10 @@
+#BlueJ class context
+comment0.target=Employee
+comment0.text=\r\n\ Write\ a\ description\ of\ class\ Employee\ here.\r\n\r\n\ @author\ (your\ name)\r\n\ @version\ (a\ version\ number\ or\ a\ date)\r\n
+comment1.params=eid\ sal
+comment1.target=void\ setData(int,\ float)
+comment2.params=
+comment2.target=int\ getEmpID()
+comment3.params=
+comment3.target=float\ getSalary()
+numComments=4
